@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h3>Registion form</h3>
+  <form action="server.php">
+    <div>
+      <label for="name"></label>
+      <input type="text" id="name" name="name " placeholder="First Name">
+      <input type="text" name="name" id="name" placeholder="Last Name">
+    </div>
+    <div>
+      <label for="gender">Please select your gender</label>
+      <select name="gender" id="gender">
+        <option value="m" selected>Male</option>
+        <option value="f">Female</option>
+        <option value="o">Others  </option>
+      </select>
+    </div><br>
+    <div>
+      Do you agree to all terms of services?
+      <input type="checkbox" name="con" id="condition" checked >
+      <label for="condition">Yes, I agree</label>
+      
+    </div>
+    <button>Register</button>
+  </form>
+</body>
+</html>
